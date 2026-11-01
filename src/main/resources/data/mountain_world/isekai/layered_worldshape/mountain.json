@@ -1,0 +1,375 @@
+{
+  "dimension": "minecraft:overworld",
+  "layers": [
+    {
+      "y_range": {
+        "min_y": -64,
+        "max_y": 195,
+        "distribution": "uniform"
+      },
+      "descriptor": {
+        "dimension": {
+          "dimension": "minecraft:overworld",
+          "required_dimension_types": [
+            "mountain_world:mountain"
+          ]
+        },
+        "playable_range": {
+          "min_y": 80,
+          "max_y": 300,
+          "distribution": "trapezoid"
+        },
+        "surface_anchor": {
+          "type": "isekai_api:world_surface"
+        },
+        "ore_strategy": {
+          "type": "isekai_api:identity"
+        },
+        "structure_strategy": {
+          "type": "isekai_api:identity"
+        },
+        "mob_spawn_strategy": {
+          "type": "isekai_api:identity"
+        },
+        "default_structure_predicate": {
+          "type": "isekai_api:solid_floor",
+          "min_clearance": 0
+        },
+        "structure_predicates": {
+          "minecraft:village_plains": {
+            "type": "isekai_api:and",
+            "all": [
+              {
+                "type": "isekai_api:y_in_range",
+                "min": 80,
+                "max": 140
+              },
+              {
+                "type": "isekai_api:solid_floor",
+                "min_clearance": 4
+              }
+            ]
+          },
+          "minecraft:village_savanna": {
+            "type": "isekai_api:and",
+            "all": [
+              {
+                "type": "isekai_api:y_in_range",
+                "min": 80,
+                "max": 140
+              },
+              {
+                "type": "isekai_api:solid_floor",
+                "min_clearance": 4
+              }
+            ]
+          },
+          "minecraft:village_taiga": {
+            "type": "isekai_api:and",
+            "all": [
+              {
+                "type": "isekai_api:y_in_range",
+                "min": 80,
+                "max": 140
+              },
+              {
+                "type": "isekai_api:solid_floor",
+                "min_clearance": 4
+              }
+            ]
+          },
+          "minecraft:village_desert": {
+            "type": "isekai_api:and",
+            "all": [
+              {
+                "type": "isekai_api:y_in_range",
+                "min": 80,
+                "max": 140
+              },
+              {
+                "type": "isekai_api:solid_floor",
+                "min_clearance": 4
+              }
+            ]
+          },
+          "minecraft:village_snowy": {
+            "type": "isekai_api:and",
+            "all": [
+              {
+                "type": "isekai_api:y_in_range",
+                "min": 200,
+                "max": 280
+              },
+              {
+                "type": "isekai_api:solid_floor",
+                "min_clearance": 4
+              }
+            ]
+          },
+          "minecraft:stronghold": {
+            "type": "isekai_api:always"
+          }
+        },
+        "applies_to": {
+          "tags": [
+            "#minecraft:is_overworld"
+          ]
+        },
+        "priority": 100
+      },
+      "transition": {
+        "type": "isekai_api:blend",
+        "blend_height": 16
+      }
+    },
+    {
+      "y_range": {
+        "min_y": 195,
+        "max_y": 320,
+        "distribution": "uniform"
+      },
+      "descriptor": {
+        "dimension": {
+          "dimension": "minecraft:overworld",
+          "required_dimension_types": [
+            "mountain_world:mountain"
+          ]
+        },
+        "playable_range": {
+          "min_y": 80,
+          "max_y": 300,
+          "distribution": "trapezoid"
+        },
+        "surface_anchor": {
+          "type": "isekai_api:world_surface"
+        },
+        "ore_strategy": {
+          "type": "isekai_api:identity"
+        },
+        "structure_strategy": {
+          "type": "isekai_api:identity"
+        },
+        "mob_spawn_strategy": {
+          "type": "isekai_api:identity"
+        },
+        "default_structure_predicate": {
+          "type": "isekai_api:solid_floor",
+          "min_clearance": 0
+        },
+        "structure_predicates": {
+          "minecraft:village_plains": {
+            "type": "isekai_api:and",
+            "all": [
+              {
+                "type": "isekai_api:y_in_range",
+                "min": 80,
+                "max": 140
+              },
+              {
+                "type": "isekai_api:solid_floor",
+                "min_clearance": 4
+              }
+            ]
+          },
+          "minecraft:village_savanna": {
+            "type": "isekai_api:and",
+            "all": [
+              {
+                "type": "isekai_api:y_in_range",
+                "min": 80,
+                "max": 140
+              },
+              {
+                "type": "isekai_api:solid_floor",
+                "min_clearance": 4
+              }
+            ]
+          },
+          "minecraft:village_taiga": {
+            "type": "isekai_api:and",
+            "all": [
+              {
+                "type": "isekai_api:y_in_range",
+                "min": 80,
+                "max": 140
+              },
+              {
+                "type": "isekai_api:solid_floor",
+                "min_clearance": 4
+              }
+            ]
+          },
+          "minecraft:village_desert": {
+            "type": "isekai_api:and",
+            "all": [
+              {
+                "type": "isekai_api:y_in_range",
+                "min": 80,
+                "max": 140
+              },
+              {
+                "type": "isekai_api:solid_floor",
+                "min_clearance": 4
+              }
+            ]
+          },
+          "minecraft:village_snowy": {
+            "type": "isekai_api:and",
+            "all": [
+              {
+                "type": "isekai_api:y_in_range",
+                "min": 200,
+                "max": 280
+              },
+              {
+                "type": "isekai_api:solid_floor",
+                "min_clearance": 4
+              }
+            ]
+          },
+          "minecraft:stronghold": {
+            "type": "isekai_api:always"
+          }
+        },
+        "applies_to": {
+          "tags": [
+            "#minecraft:is_overworld"
+          ]
+        },
+        "priority": 100,
+        "content_overrides": {
+          "block_overrides": {
+            "surface_top": {
+              "minecraft:mushroom_fields": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:stony_shore": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:swamp": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:mangrove_swamp": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:snowy_slopes": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:snowy_plains": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:snowy_beach": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:windswept_gravelly_hills": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:grove": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:windswept_hills": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:snowy_taiga": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:windswept_forest": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:taiga": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:plains": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:meadow": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:beach": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:forest": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:old_growth_spruce_taiga": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:flower_forest": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:birch_forest": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:dark_forest": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:savanna_plateau": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:savanna": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:jungle": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:badlands": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:desert": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:wooded_badlands": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:jagged_peaks": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:stony_peaks": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:frozen_river": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:river": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:ice_spikes": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:old_growth_pine_taiga": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:sunflower_plains": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:old_growth_birch_forest": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:sparse_jungle": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:bamboo_jungle": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:eroded_badlands": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:windswept_savanna": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:cherry_grove": {
+                "Name": "minecraft:snow_block"
+              },
+              "minecraft:frozen_peaks": {
+                "Name": "minecraft:snow_block"
+              }
+            }
+          }
+        }
+      },
+      "transition": {
+        "type": "isekai_api:hard"
+      }
+    }
+  ]
+}

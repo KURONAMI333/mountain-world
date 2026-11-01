@@ -384,6 +384,30 @@
     }
   ],
   "surface_rule": {
-    "type": "isekai_api:vanilla_overworld_surface"
+    "type": "minecraft:sequence",
+    "sequence": [
+      {
+        "type": "minecraft:condition",
+        "if_true": {
+          "type": "minecraft:above_preliminary_surface"
+        },
+        "then_run": {
+          "type": "minecraft:condition",
+          "if_true": {
+            "type": "minecraft:water",
+            "offset": 0,
+            "surface_depth_multiplier": 0,
+            "add_stone_depth": false
+          },
+          "then_run": {
+            "type": "isekai_api:worldshape_surface_top",
+            "dimension": "minecraft:overworld"
+          }
+        }
+      },
+      {
+        "type": "isekai_api:vanilla_overworld_surface"
+      }
+    ]
   }
 }

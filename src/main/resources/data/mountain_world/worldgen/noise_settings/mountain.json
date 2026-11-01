@@ -223,7 +223,7 @@
                           "argument1": "mountain_world:depth",
                           "argument2": {
                             "type": "minecraft:cache_2d",
-                            "argument": "minecraft:overworld_amplified/factor"
+                            "argument": "mountain_world:factor"
                           }
                         }
                       }

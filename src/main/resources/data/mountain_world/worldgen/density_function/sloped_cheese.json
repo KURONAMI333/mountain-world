@@ -24,7 +24,7 @@
             }
           }
         },
-        "argument2": "minecraft:overworld_amplified/factor"
+        "argument2": "mountain_world:factor"
       }
     }
   },

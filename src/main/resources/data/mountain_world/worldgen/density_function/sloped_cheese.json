@@ -12,7 +12,7 @@
           "argument1": "mountain_world:depth",
           "argument2": {
             "type": "minecraft:mul",
-            "argument1": "minecraft:overworld_amplified/jaggedness",
+            "argument1": "mountain_world:jaggedness",
             "argument2": {
               "type": "minecraft:half_negative",
               "argument": {

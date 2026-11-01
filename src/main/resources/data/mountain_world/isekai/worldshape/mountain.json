@@ -1,5 +1,10 @@
 {
-  "dimension": "minecraft:overworld",
+  "dimension": {
+    "dimension": "minecraft:overworld",
+    "required_dimension_types": [
+      "mountain_world:mountain"
+    ]
+  },
 
   "playable_range": {
     "min_y": 80,

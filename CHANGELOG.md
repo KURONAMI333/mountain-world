@@ -3,6 +3,35 @@
 All notable changes to Mountain World follow this file. Versions before 1.0.0
 were development-only and not released.
 
+## [3.0.0] — 2026-10-30
+
+Requires Isekai API 3.0.0. Terrain is unchanged: the noise settings, biomes,
+ores, structures and surface blocks generate exactly as in 1.1.0.
+
+### Changed
+- **Mountain World is now a world type, not an overworld replacement.** Create a
+  new world with the vanilla world untouched, then pick **Mountain World** in
+  the world type list. The vanilla overworld noise-settings override
+  (`data/minecraft/worldgen/noise_settings/overworld.json`) is gone, so Mountain
+  World no longer fights other terrain mods (Tropical, Tundra, Terralith, BYG)
+  over the same file. Worlds made by an earlier version keep their explored
+  chunks but generate vanilla terrain in unvisited areas, so the boundary is a
+  visible seam — play an old save on the version that created it.
+- The mountain noise settings moved to
+  `data/mountain_world/worldgen/noise_settings/mountain.json` (identical
+  content), with its own dimension type at
+  `data/mountain_world/dimension_type/mountain.json` (vanilla overworld rules,
+  vanilla sky and clouds) and a world preset at
+  `data/mountain_world/worldgen/world_preset/mountain_world.json`. The preset is
+  merged into the vanilla `world_preset/normal` tag, which is what puts it in the
+  create-world list.
+- The worldshape applies only to dimensions using the Mountain World dimension
+  type (`required_dimension_types`), so a vanilla world in the same save is left
+  alone.
+- The biome and structure modifiers now reference the worldshape
+  (`apply_worldshape_ref` / `apply_worldshape_structures_ref`) instead of
+  carrying an inline copy, so the worldshape JSON is the single source of truth.
+
 ## [1.1.0] — 2026-08-05
 
 Requires Isekai API 2.x. No world-generation change: terrain, biomes, ores,

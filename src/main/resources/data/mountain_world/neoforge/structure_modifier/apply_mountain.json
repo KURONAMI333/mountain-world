@@ -1,31 +1,4 @@
 {
-  "type": "isekai_api:apply_worldshape_structures",
-  "worldshape": {
-    "dimension": "minecraft:overworld",
-
-    "playable_range": {
-      "min_y": 80,
-      "max_y": 300,
-      "distribution": "trapezoid"
-    },
-
-    "surface_anchor": { "type": "isekai_api:world_surface" },
-
-    "ore_strategy":       { "type": "isekai_api:identity" },
-    "structure_strategy": { "type": "isekai_api:identity" },
-    "mob_spawn_strategy": { "type": "isekai_api:identity" },
-
-    "default_structure_predicate": { "type": "isekai_api:always" },
-
-    "exclusions": {
-      "structures": [
-        "minecraft:monument",
-        "minecraft:shipwreck",
-        "minecraft:shipwreck_beached",
-        "minecraft:buried_treasure",
-        "minecraft:ocean_ruin_cold",
-        "minecraft:ocean_ruin_warm"
-      ]
-    }
-  }
+  "type": "isekai_api:apply_worldshape_structures_ref",
+  "dimension": "minecraft:overworld"
 }

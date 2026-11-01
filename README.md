@@ -10,7 +10,7 @@
 
 ## Concept
 
-There is no plain, no flat coast, no horizontal expanse — only slope, valley, and peak. Vanilla ores, structures, and mobs are remapped via [Isekai API](https://github.com/KURONAMI333/isekai-api): villages sit in valleys, strongholds in the deepest chasms, glaciers cap the highest peaks.
+There is no plain, no flat coast, no horizontal expanse — only slope, valley, and peak. Vanilla ores, structures, and mobs are remapped via [Isekai API](https://github.com/KURONAMI333/isekai-api): villages sit in valleys, glaciers cap the highest peaks.
 
 Pairs naturally with bridge / rope / climbing / glider mods (YUNG's Bridges, Sophisticated Ropes, Iron Jetpacks, Create: Aeronautics).
 
@@ -22,9 +22,10 @@ Mountain World ships **only datapack JSON**. The create-world entry is a world p
 2. **`data/mountain_world/worldgen/noise_settings/mountain.json`** — this world type's own noise settings: vanilla's `amplified` preset (triples vertical scale via tuned `offset` / `factor` density functions). Terrain easily reaches Y=280+ and bottoms out below Y=0. Same terrain as 1.x.
 3. **`data/mountain_world/isekai/worldshape/mountain.json`** — the worldshape. It applies only to dimensions using this world type's dimension type (`required_dimension_types`), so vanilla and other world types are left alone:
    - `playable_range` Y=80..300 with `trapezoid` distribution (centre-heavy)
-   - `ore_strategy: linear` — every ore's Y band stretches across the mountain volume
-   - Per-structure predicates: villages low in valleys (Y 80..140 + solid floor); snowy villages high in glacier band (Y 200..280); strongholds in deep chasms (Y &lt;= 30); ocean structures excluded entirely
-   - sky color #79CCFD, fog color #AF00FF (cold high-altitude tint)
+   - `ore_strategy: identity` — every ore keeps its vanilla Y band, so the chasms below Y 80 carry the low bands and the slopes carry the high ones
+   - Per-structure predicates: villages low in valleys (Y 80..140 + solid floor); snowy villages high in the glacier band (Y 200..280); strongholds are always allowed; every other structure only needs a solid block under its start position instead of a Y band
+   - `applies_to` is the `#minecraft:is_overworld` tag, so ocean, badlands and cave biomes are covered too
+   - No sky or fog colour overrides: each biome keeps its vanilla sky and fog
 4. **`data/mountain_world/neoforge/{biome_modifier,structure_modifier}/apply_mountain.json`** — point Isekai at the worldshape by reference.
 
 No Mixins, no custom blocks, no custom mobs. Mountain shape comes from vanilla's `amplified` noise; Isekai handles the rule adaptation.
@@ -34,7 +35,7 @@ No Mixins, no custom blocks, no custom mobs. Mountain shape comes from vanilla's
 1. Install [Isekai API](https://github.com/KURONAMI333/isekai-api) and Mountain World together.
 2. Create a new world and pick **Mountain World** in the world type list. Worlds made by an earlier version keep the chunks you already explored, but anything not yet generated comes out as vanilla terrain, so the boundary is a visible seam. An older save is best played on the version that created it.
 3. Spawn somewhere on a mountainside around Y=120-180.
-4. Climb peaks for glacier biomes. Descend chasms (Y &lt; 30) to find strongholds.
+4. Climb peaks for glacier biomes. Descend into the chasms for the low ore bands.
 
 ## Dependencies
 

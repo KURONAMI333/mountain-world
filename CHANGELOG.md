@@ -5,8 +5,8 @@ were development-only and not released.
 
 ## [3.0.0] — 2026-10-30
 
-Requires Isekai API 3.0.0. Terrain is unchanged: the noise settings, biomes,
-ores, structures and surface blocks generate exactly as in 1.1.0.
+Requires Isekai API 3.0.0. The terrain shape is unchanged: the noise settings,
+biomes and surface blocks generate exactly as in 1.1.0.
 
 ### Changed
 - **Mountain World is now a world type, not an overworld replacement.** Create a
@@ -31,6 +31,27 @@ ores, structures and surface blocks generate exactly as in 1.1.0.
 - The biome and structure modifiers now reference the worldshape
   (`apply_worldshape_ref` / `apply_worldshape_structures_ref`) instead of
   carrying an inline copy, so the worldshape JSON is the single source of truth.
+- **Ore bands are no longer stretched.** `ore_strategy` is `identity`, so every
+  ore keeps its vanilla Y band and the chasms below Y 80 carry the low bands
+  (diamond, redstone, lapis, gold) again.
+- **The worldshape covers every overworld biome.** `applies_to` is the
+  `#minecraft:is_overworld` tag instead of a 38-biome list, so the ocean,
+  badlands and cave biomes that were missing now get the same rules.
+- **Ocean structures are back.** The `never` predicates for monument, shipwreck,
+  shipwreck_beached, buried_treasure and the two ocean ruins are gone, so the
+  sea generates its vanilla content.
+- **The sky and fog colours are gone.** The worldshape no longer overrides
+  `sky_color` / `fog_color`, so each biome shows its vanilla sky and fog.
+
+### Fixed
+- **The blanket Y gate on structures is gone.**
+  `default_structure_predicate` is `solid_floor` with `min_clearance` 0. The
+  previous `y_in_range 80..300` rejected every structure whose generation stub
+  sat below Y 80, so mineshafts, ancient cities, trial chambers and ocean
+  structures never generated.
+- **Strongholds always generate.** The old predicate tested a constant Y and
+  could never move a stronghold; it is replaced by `isekai_api:always`, so the
+  End stays reachable. The README no longer claims strongholds sit in chasms.
 
 ## [1.1.0] — 2026-08-05
 

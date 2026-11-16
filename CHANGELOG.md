@@ -5,7 +5,7 @@ were development-only and not released.
 
 ## [3.0.0] — 2026-10-30
 
-Requires Isekai API 3.0.0. The terrain shape is unchanged: the noise settings,
+Requires Isekai API 3.0.1. The terrain shape is unchanged: the noise settings,
 biomes and surface blocks generate exactly as in 1.1.0.
 
 ### Changed
@@ -45,6 +45,8 @@ biomes and surface blocks generate exactly as in 1.1.0.
 - **The fog closes in on the mountain.** Both worldshape layers set the fog to
   start at 64 blocks and end at 256, so the far peaks fade into haze a little
   earlier than vanilla. The fog colour is still each biome's vanilla colour.
+- **Trees stop below the snow line.** Trees no longer grow from Y185 upward, so
+  the snowy peaks are bare snow and rock instead of carrying forest.
 
 ### Fixed
 - **The blanket Y gate on structures is gone.**

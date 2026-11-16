@@ -119,6 +119,34 @@
         "client_atmosphere": {
           "fog_near_distance": 64.0,
           "fog_far_distance": 256.0
+        },
+        "content_overrides": {
+          "feature_predicates": {
+            "minecraft:bamboo_vegetation": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:birch_tall": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:dark_forest_vegetation": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_badlands": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_birch": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_birch_and_oak": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_cherry": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_flower_forest": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_grove": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_jungle": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_mangrove": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_meadow": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_old_growth_pine_taiga": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_old_growth_spruce_taiga": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_plains": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_savanna": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_snowy": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_sparse_jungle": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_swamp": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_taiga": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_water": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_windswept_forest": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_windswept_hills": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 },
+            "minecraft:trees_windswept_savanna": { "type": "isekai_api:y_in_range", "min": -64, "max": 184 }
+          }
         }
       },
       "transition": {

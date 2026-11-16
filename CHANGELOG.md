@@ -42,6 +42,9 @@ biomes and surface blocks generate exactly as in 1.1.0.
   sea generates its vanilla content.
 - **The sky and fog colours are gone.** The worldshape no longer overrides
   `sky_color` / `fog_color`, so each biome shows its vanilla sky and fog.
+- **The fog closes in on the mountain.** Both worldshape layers set the fog to
+  start at 64 blocks and end at 256, so the far peaks fade into haze a little
+  earlier than vanilla. The fog colour is still each biome's vanilla colour.
 
 ### Fixed
 - **The blanket Y gate on structures is gone.**

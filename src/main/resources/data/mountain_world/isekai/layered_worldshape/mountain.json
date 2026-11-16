@@ -115,7 +115,11 @@
             "#minecraft:is_overworld"
           ]
         },
-        "priority": 100
+        "priority": 100,
+        "client_atmosphere": {
+          "fog_near_distance": 64.0,
+          "fog_far_distance": 256.0
+        }
       },
       "transition": {
         "type": "isekai_api:blend",
@@ -237,6 +241,10 @@
           ]
         },
         "priority": 100,
+        "client_atmosphere": {
+          "fog_near_distance": 64.0,
+          "fog_far_distance": 256.0
+        },
         "content_overrides": {
           "block_overrides": {
             "surface_top": {

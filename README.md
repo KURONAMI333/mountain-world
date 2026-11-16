@@ -23,7 +23,7 @@ Mountain World ships **only datapack JSON**. The create-world entry is a world p
 3. **`data/mountain_world/isekai/layered_worldshape/mountain.json`** — the worldshape, split into two Y layers so the snow line exists. It applies only to dimensions using this world type's dimension type (`required_dimension_types`), so vanilla and other world types are left alone:
    - `playable_range` Y=80..300 with `trapezoid` distribution (centre-heavy)
    - Below Y 195: the plain descriptor, so every biome keeps its vanilla surface (grass, sand, red sand, stone…)
-   - Above Y 195: the same descriptor plus `block_overrides.surface_top` of `minecraft:snow_block` for all 41 land biomes (oceans and the three 3D cave biomes are left out; the `water` guard already keeps snow off anything submerged)
+   - Above Y 195: the same descriptor plus `content_overrides.block_overrides.surface_top` of `minecraft:snow_block` for all 41 land biomes (oceans and the three 3D cave biomes are left out; the `water` guard already keeps snow off anything submerged)
    - The seam is a `blend` of 16 blocks, so the snow line is a dithered band around Y 195 rather than a ruler-straight edge on every slope
    - `ore_strategy: identity` — every ore keeps its vanilla Y band, so the chasms below Y 80 carry the low bands and the slopes carry the high ones
    - Per-structure predicates: villages low in valleys (Y 80..140 + solid floor); snowy villages high in the glacier band (Y 200..280); strongholds are always allowed; every other structure only needs a solid block under its start position instead of a Y band

@@ -4,7 +4,7 @@
 
 [![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-lightgrey.svg)](LICENSE)
 [![NeoForge 1.21.1](https://img.shields.io/badge/NeoForge-1.21.1-orange.svg)](https://neoforged.net)
-[![Depends on Isekai API](https://img.shields.io/badge/Depends-Isekai%20API%203.0.0-9333ea)](https://github.com/KURONAMI333/isekai-api)
+[![Depends on Isekai API](https://img.shields.io/badge/Depends-Isekai%20API%203.0.1-9333ea)](https://github.com/KURONAMI333/isekai-api)
 
 ---
 
@@ -16,7 +16,7 @@ Pairs naturally with bridge / rope / climbing / glider mods (YUNG's Bridges, Sop
 
 ## How it works
 
-Mountain World ships **only datapack JSON**. The create-world entry is a world preset, and no vanilla file is replaced:
+Mountain World ships **only datapack JSON** apart from a one-class mod entry point. The create-world entry is a world preset, and no vanilla file is replaced:
 
 1. **`data/mountain_world/worldgen/world_preset/mountain_world.json`** — the world type shown in the create-world screen, plus `data/mountain_world/dimension_type/mountain.json` (vanilla overworld rules, vanilla sky and clouds). The preset is added to the vanilla `world_preset/normal` tag, so it appears in the world type list alongside Default.
 2. **`data/mountain_world/worldgen/noise_settings/mountain.json`** — this world type's own noise settings: its own `offset`, `factor` and `jaggedness` density functions (tuned for tall ridged mountains with plateau floors). Terrain easily reaches Y=280+ and bottoms out below Y=0. Its `surface_rule` puts `isekai_api:worldshape_surface_top` ahead of the vanilla overworld rule, gated by `above_preliminary_surface` and `water`, so the snow line only touches the block you can stand on and never a lake bed or a cave floor.
@@ -28,7 +28,8 @@ Mountain World ships **only datapack JSON**. The create-world entry is a world p
    - `ore_strategy: identity` — every ore keeps its vanilla Y band, so the chasms below Y 80 carry the low bands and the slopes carry the high ones
    - Per-structure predicates: villages low in valleys (Y 80..140 + solid floor); snowy villages high in the glacier band (Y 200..280); strongholds are always allowed; every other structure only needs a solid block under its start position instead of a Y band
    - `applies_to` is the `#minecraft:is_overworld` tag, so ocean, badlands and cave biomes are covered too
-   - No sky or fog colour overrides: each biome keeps its vanilla sky and fog
+   - No sky or fog colour overrides: each biome keeps its vanilla sky and fog. Both layers set the fog distance to 64..256, so far peaks fade into haze a little earlier than vanilla
+   - `feature_predicates` cap the 24 overworld tree features at Y 184, so trees stop below the snow line (tree line Y 185). This needs Isekai API 3.0.1, which evaluates feature predicates at the feature's final position
 4. **`data/mountain_world/neoforge/{biome_modifier,structure_modifier}/apply_mountain.json`** — point Isekai at the worldshape by reference.
 
 No Mixins, no custom blocks, no custom mobs. Mountain shape comes from this world type's own density functions; Isekai handles the rule adaptation and the snow line.
@@ -43,7 +44,7 @@ No Mixins, no custom blocks, no custom mobs. Mountain shape comes from this worl
 ## Dependencies
 
 - NeoForge 1.21.1
-- [Isekai API 3.0.0+ (below 4.0.0)](https://github.com/KURONAMI333/isekai-api) (required, loaded automatically)
+- [Isekai API 3.0.1+ (below 4.0.0)](https://github.com/KURONAMI333/isekai-api) (required)
 
 ## Building from source
 

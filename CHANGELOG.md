@@ -3,10 +3,11 @@
 All notable changes to Mountain World follow this file. Versions before 1.0.0
 were development-only and not released.
 
-## [3.0.0] — 2026-10-30
+## [3.0.0] — 2026-12-07
 
-Requires Isekai API 3.0.1. The terrain shape is unchanged: the noise settings,
-biomes and surface blocks generate exactly as in 1.1.0.
+Requires Isekai API 3.0.1. Custom mountain terrain (offset, factor and
+jaggedness), a snow line at Y 195, a tree line at Y 185, mountain fog, and a
+world-type preset replace the 1.x overworld override.
 
 ### Changed
 - **Mountain World is now a world type, not an overworld replacement.** Create a
@@ -18,8 +19,9 @@ biomes and surface blocks generate exactly as in 1.1.0.
   chunks but generate vanilla terrain in unvisited areas, so the boundary is a
   visible seam — play an old save on the version that created it.
 - The mountain noise settings moved to
-  `data/mountain_world/worldgen/noise_settings/mountain.json` (identical
-  content), with its own dimension type at
+  `data/mountain_world/worldgen/noise_settings/mountain.json` with custom
+  offset, factor and jaggedness density functions (replacing vanilla amplified
+  terrain) and a two-layer snow line at Y 195, with its own dimension type at
   `data/mountain_world/dimension_type/mountain.json` (vanilla overworld rules,
   vanilla sky and clouds) and a world preset at
   `data/mountain_world/worldgen/world_preset/mountain_world.json`. The preset is
